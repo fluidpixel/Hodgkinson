@@ -18,15 +18,18 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Hodgkinson Clinical Psychology
+title: LHCP Clinical Psychology
+header_pages:
+  - index.markdown
+  - about.markdown
 email: admin@lhcp.com.au
 phone: 0447 688 364
 description: >- # this means to ignore newlines until "baseurl:"
   Rockhampton based Clinical Psychologist
 location: George Street Business Lounge, Suite 8, 4/111 George Street, Rockhampton
 baseurl: "" # the subpath of your site, e.g. /blog
-abn: 93146448566
-author: Luke Hodgkinson
+company: LHCP PTY LTD
+abn: 51696334353
 url: "https://lhcp.com.au" # the base hostname & protocol for your site, e.g. http://example.com
 # twitter_username: 
 # github_username:  

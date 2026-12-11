@@ -3,11 +3,12 @@
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 
 layout: home
+link: Home
 image: assets/logo_color.png
 ---
-**Hodgkinson Clinical Psychology**, located in Rockhampton, was established in November of 2024 by Luke Hodgkinson (Clinical Psychologist) with the aim of providing a comprehensive, collaborative and multidisciplinary approach to mental health care. 
+**LHCP Clinical Psychology**, located in Rockhampton, was established in November of 2024 with the aim of providing a comprehensive, collaborative and multidisciplinary approach to mental health care. 
 
-## Services provided by Hodgkinson Clinical Psychology 
+## Services provided by LHCP 
 
 * Psychological Assessment (Private, NDIS Self-Managed and NDIS Plan Managed Participants)
 * Anxiety and Depression
